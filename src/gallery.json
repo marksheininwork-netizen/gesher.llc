@@ -1,0 +1,322 @@
+{
+ "Sawn Timber": {
+  "subcategories": [
+   "Hardwood - Red Meranti (Malaysian)",
+   "Hardwood - Ash wood (American)",
+   "Hardwood - White Oak (American)",
+   "Hardwood - Red Oak (American)",
+   "Hardwood - Cherry wood (American)",
+   "Hardwood - Walnut (American)",
+   "Hardwood - Southern Yellow Pine (American)",
+   "Hardwood - Hard Maple (American)",
+   "Hardwood - Beechwood (European)",
+   "Hardwood - Iroko (African)",
+   "Hardwood - Movingui (African)",
+   "Hardwood - Okume (African)",
+   "Hardwood - Mahagony (African)",
+   "Hardwood - Dabema (African)",
+   "Hardwood - Okan (African)",
+   "Hardwood - Wawa (African)",
+   "Hardwood - Burma Teak (Burma)",
+   "Softwood - Austrian White wood",
+   "Softwood - Romanian White wood",
+   "Softwood - Canadian White wood"
+  ],
+  "images": {
+   "Hardwood - Red Meranti (Malaysian)": [
+    "https://sohotimber.com/wp-content/uploads/2025/07/2X12.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/3x10-red-meranti.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/4x8-sotck-b.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/4x8-stock-a.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/4x8-stock.jpg"
+   ],
+   "Hardwood - Ash wood (American)": [
+    "https://sohotimber.com/wp-content/uploads/2025/07/Ash-Wood-1.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/Ash-Wood-2.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/Ash-Wood-3.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/Ash-wood-kd-1.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/Ash-wood-kd-2.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/Ash-wood-kd-3.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/Ash-wood-kd-4.jpg"
+   ],
+   "Hardwood - White Oak (American)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/121e1fa0a_WHITE-OAK-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/2c2c722d4_Canada-White-Wood-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/f1f040018_Canada-White-Wood-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/e6a5a010f_Canada-White-Wood-3.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/b99d47c05_Canada-White-Wood-4.jpg"
+   ],
+   "Hardwood - Red Oak (American)": [
+    "https://sohotimber.com/wp-content/uploads/2025/07/2X6-WIDER-KD.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/2X6-WIDER-KDa.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/2x6-WIDER-KD-b.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/RED-OAK-B.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/RED-OAK-C.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/RED-OAK.jpg"
+   ],
+   "Hardwood - Cherry wood (American)": [
+    "https://sohotimber.com/wp-content/uploads/2025/07/CHERRY-WOOD.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/CHERRY-WOOD-2.jpg",
+    "https://sohotimber.com/wp-content/uploads/2025/07/CHERRY-WOOD-1.jpg"
+   ],
+   "Hardwood - Walnut (American)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/2e7781ace_walnut-2b.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/e89c1c02b_walnut-2b-169x300.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/bf5e7e37a_walnut-sc.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/503a603df_walnut-sc-169x300.jpg"
+   ],
+   "Hardwood - Southern Yellow Pine (American)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/2156d6773_2X8-PINE-WOOD.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/fe9bf9776_2X8-PINE-WOOD-225x300.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/6fa7b2e10_Pine-Logs-01.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/0cbf30473_Pine-Logs-01-300x200.jpg"
+   ],
+   "Hardwood - Hard Maple (American)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/86385eaa0_C.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/7fa70cac6_D.jpg"
+   ],
+   "Hardwood - Beechwood (European)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/063b14bcd_BEECH-WOOD-A.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/01e8e0d4e_BEECH-WOOD-A-169x300.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/a4c58e93b_BEECH-WOOD-D.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/c804577b5_BEECH-WOOD-D-300x300.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/15b1e0e6d_BEECH-WOOD-E.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/6f4c5ad9a_BEECH-WOOD-E-300x225.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/9b7d19452_BEECH-WOOD-F.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/8a06b7091_BEECH-WOOD-F-169x300.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/97330cec2_POLLIEMIER-BEECH-WOOD.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/460e895f3_POLLIEMIER-BEECH-WOOD-287x300.jpg"
+   ],
+   "Hardwood - Iroko (African)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/d1f265c68_IROKO-3A.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/b7bb8928e_IROKO-3A-300x225.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/37ebaf7c8_IROKO-3B.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/c6d9cd017_IROKO-3B-300x225.jpg"
+   ],
+   "Hardwood - Movingui (African)": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/dd249a344_20231130_091409.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/7f2cbbf74_20231130_091435.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/1b05b18db_20231130_091455.jpg"
+   ],
+   "Hardwood - Okume (African)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/1241d14fd_OKOUME-C.jpg"
+   ],
+   "Hardwood - Mahagony (African)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/c81e992f9_African-sawn-Kosipo-wood.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/eb039ece0_Kosipo-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/abfd3a011_Kosipo-2-rotated.jpg"
+   ],
+   "Hardwood - Dabema (African)": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/5b9d8ce0d_3-kd-dabeema-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/5b8e42919_3-kd-dabeema-1-300x225.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/7b24d4b52_3-kd-dabeema-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/a37ffd218_3-kd-dabeema-2-300x225.jpg"
+   ],
+   "Hardwood - Okan (African)": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/526b2e5ba_01bce753-7ad4-477d-a262-b0cecb73a06f.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/5eb5b9807_oakn.jpg"
+   ],
+   "Hardwood - Wawa (African)": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/a66dd8b9f_20230927_165152.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/5e448ae30_20230927_165159.jpg"
+   ],
+   "Hardwood - Burma Teak (Burma)": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/9126c8c5f_C-1.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/2d66afd1a_D-1.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/f8c400733_E.jpg"
+   ],
+   "Softwood - Austrian White wood": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/7fb8fa594_White-Wood-Austria-01-rotated.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/21d6f36b7_White-Wood-Austria-04.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/98869a0cb_White-Wood-Austria-08.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/5a03e8636_White-Wood-5.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/85b7b632b_image.png"
+   ],
+   "Softwood - Romanian White wood": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/63daa6f9b_White-Wood-Romania-01.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/a697c811f_White-Wood-Romania-04.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/6300f6840_White-Wood-Romania-06.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/4a2a458cc_White-Wood-Romania-08.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/700694f34_White-Wood-Romania-10.jpg"
+   ],
+   "Softwood - Canadian White wood": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/2070c54b5_Canada-White-Wood-1.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/c190b7902_Canada-White-Wood-2.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/d2d444a24_Canada-White-Wood-3.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/59713f253_Canada-White-Wood-4.jpg"
+   ]
+  }
+ },
+ "MDF": {
+  "subcategories": [
+   "Plain MDF",
+   "MR MDF",
+   "FR MDF",
+   "Melamine",
+   "Jumbo MR",
+   "Jumbo Plain"
+  ],
+  "images": {
+   "Plain MDF": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/4f97cad53_IMG_0114.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/637e2482f_PLAIN-MDF-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/c74b58ca1_PLAIN-MDF-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/883c1e431_Plain-MDF-3.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/36fdb4ac5_Plain-MDF-4.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/7cca0b802_Plain-MDF-5.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/f2622cb24_MR-MDF-3.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/4b29c4220_Finsa-FR-MDF-01.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/d1b84c5ad_Finsa-FR-MDF-02.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/4e13a90f3_Finsa-FR-MDF-03.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/99fb078d6_FR-MDF-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/b7d615590_Melamine-MDF-1.jpg"
+   ],
+   "MR MDF": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/53e92d5c6_MR-MDF-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/8b3e41a7d_MR-MDF-1-169x300.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/ccde9c71a_MR-MDF-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/02c6a5f84_MR-MDF-2-300x300.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/8989e1854_MR-MDF-3.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/bc31c4ebd_MR-MDF-3-300x225.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/68f6da068_MR-MDF-4.jpg"
+   ],
+   "FR MDF": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/38f95cd7e_FR-MDF-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/ae64aa866_Finsa-FR-MDF-03.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/9686b8b4a_Finsa-FR-MDF-02.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/cc5006904_Finsa-FR-MDF-01.jpg"
+   ],
+   "Melamine": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/46b891794_ChipBoard-Melamine-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/f2061471b_ChipBoard-Melamine-2.jpg"
+   ],
+   "Jumbo MR": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/20c98b6e8_JUMBO-MR-MDF-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/be82c20ef_JUMBO-MR-MDF-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/73ba9fb1b_JUMBO-MR-MDF-3.jpg"
+   ],
+   "Jumbo Plain": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/a36c39d91_JUMBO-PLAIN-MDF.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/3e0910e36_JUMBO-PLAIN-MDF-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/8fd907405_JUMBO-PLAIN-MDF-3.jpg"
+   ]
+  }
+ },
+ "PLY": {
+  "subcategories": [
+   "Commercial - India",
+   "Commercial - Korindo",
+   "Commercial - Malaysia",
+   "Film Faced",
+   "Birch",
+   "Bendy"
+  ],
+  "images": {
+   "Commercial - India": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/636eb01e3_INDIA-PLY-WBP-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/6684ced1e_INDIA-PLY-WBP-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/b73817756_INDIA-PLYW-WBP-3.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/57dceedbb_INDIA-GERJAN-BRAND1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/b7a4b9d85_INDIA-GERJAN-BRNAD.jpg"
+   ],
+   "Commercial - Korindo": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/b9b3c7967_KORINDO-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/d0785c6c2_KORINDO-3.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/9f502aece_KORINDO-4.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/37413bb36_KORINDO-5.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/a3aa42b6d_KORINDO-6.jpg"
+   ],
+   "Commercial - Malaysia": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/235dfb9a9_12MM-MALASIAPLY.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/d02bf061f_commply-MALASIAPLY.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/a8d3a91dd_lumber-man-ply-malaysia.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/c3aa40e99_lumber-man-ply-malaysiajpg1_.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/0922ad724_WBP-52-MALASIAPLY.jpg"
+   ],
+   "Film Faced": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/87bbf2e3f_ChipBoard-Melamine-1-scaled.jpg"
+   ],
+   "Birch": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/87bbf2e3f_ChipBoard-Melamine-1-scaled.jpg"
+   ],
+   "Bendy": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/87bbf2e3f_ChipBoard-Melamine-1-scaled.jpg"
+   ]
+  }
+ },
+ "Chipboard": {
+  "subcategories": [
+   "Plain",
+   "Melamine"
+  ],
+  "images": {
+   "Plain": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/d042742f9_chip-board-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/922f28550_chip-board-2.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/a7211f7a4_chip-board-3.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/4062c7e14_chip-board-3x7x44mm-a.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/c00d4cdbe_CHIPBOARD-4.jpg"
+   ],
+   "Melamine": [
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/46b891794_ChipBoard-Melamine-1.jpg",
+    "https://base44.app/api/apps/697d1959ec09b851f1e90dd2/files/public/697d1959ec09b851f1e90dd2/f2061471b_ChipBoard-Melamine-2.jpg"
+   ]
+  }
+ },
+ "Logs": {
+  "subcategories": [
+   "Hardwood",
+   "Softwood",
+   "Poles"
+  ],
+  "images": {
+   "Hardwood": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/ef2ab9f5d_cut-from-logs-1.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/ca895bcbe_cut-from-logs-2-rotated.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/ac68060fc_cut-from-logs-3.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/c2e8f16dd_IMG_0102.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/1e1bdf0ef_IMG_0104-rotated.jpg"
+   ],
+   "Softwood": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/97fa28e8a_Pine-Logs-01.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/fb6f49f21_Pine-Logs-03.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/9a8e09d17_Pine-Logs-07.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/eaa164ec7_Pine-Logs-09.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/3e0feda05_Pine-Logs-10.jpg"
+   ],
+   "Poles": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/855f65599_POLLS-YELLOW-PINE-1.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/57423c963_POLLS-YELLOW-PINE-2.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/9ecaa747a_POLLS-YELLOW-PINE-3.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/be49453db_POLLS-YELLOW-PINE-5.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/3b4cbee4b_POLLS-YELLOW-PINE-6.jpg"
+   ]
+  }
+ },
+ "OSB": {
+  "subcategories": [
+   "OSB"
+  ],
+  "images": {
+   "OSB": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/7a502f779_Plywood-OSB.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/7c3c8ccd3_OSB-1.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/e577b2b50_OSB-2.jpg"
+   ]
+  }
+ },
+ "Saw Mill": {
+  "subcategories": [
+   "Saw Mill"
+  ],
+  "images": {
+   "Saw Mill": [
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/aa640e547_IMG_0075.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/2f1c1a2e5_IMG_0078.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/e8558ac94_IMG_0082.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/cecac1c17_IMG_0085.jpg",
+    "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/697d1959ec09b851f1e90dd2/9c3d5c0d4_IMG_0089.jpg"
+   ]
+  }
+ }
+}
