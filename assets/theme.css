@@ -29,3 +29,23 @@
         ::-webkit-scrollbar-thumb:hover {
           background: #A87841;
         }
+
+/* Entrance animations, matching the original site's motion settings
+   (fade in while moving 20px, 0.6s, with each element's original delay). */
+@keyframes g-up { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+@keyframes g-left { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: none; } }
+@keyframes g-right { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: none; } }
+@keyframes g-zoom { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: none; } }
+@keyframes g-fade { from { opacity: 0; } to { opacity: 1; } }
+html.anim [data-anim] {
+  animation-duration: var(--gd, .3s);
+  animation-delay: var(--gdl, 0s);
+  animation-timing-function: cubic-bezier(.42, 0, .58, 1);
+  animation-fill-mode: both;
+}
+html.anim [data-anim="up"] { animation-name: g-up; }
+html.anim [data-anim="left"] { animation-name: g-left; }
+html.anim [data-anim="right"] { animation-name: g-right; }
+html.anim [data-anim="zoom"] { animation-name: g-zoom; }
+html.anim [data-anim="fade"] { animation-name: g-fade; }
+@media (prefers-reduced-motion: reduce) { html.anim [data-anim] { animation: none; } }

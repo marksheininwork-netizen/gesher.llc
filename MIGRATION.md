@@ -14,8 +14,13 @@ The live site and its DNS are untouched. Nothing here switches the domain.
   Dec 10). 7 more are missing on the live site itself and keep their old addresses (see
   `media/MISSING.txt`). The 23 photos from sohotimber.com are not copied.
 - **Documents:** the site links no PDFs or other documents.
-- **Layout:** same compiled stylesheet and markup as the original. Side-by-side screenshots are
-  **not verified** yet, because no preview is deployed.
+- **Layout:** same compiled stylesheet and the same markup as the original, produced by the live
+  site's own code. On Dec 10 the live FR MDF page, as a browser renders it, was compared tag by
+  tag with this copy: every element and class is identical; only image and link addresses differ
+  (they now point at this site). The entrance animations (fade and 20px slide, 0.6s, with each
+  element's original delay), the Gallery's zoom-in tiles and its opening animation are reproduced
+  from the original's settings. Pixel screenshots side by side are **not taken**: this build
+  environment has no browser, and the copy has no preview address yet.
 - **Ready to switch:** no. See open issues.
 
 ## How this copy is built

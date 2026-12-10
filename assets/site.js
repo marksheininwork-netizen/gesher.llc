@@ -126,20 +126,29 @@
               '</div><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">' +
               imgs.map(function (src, y) {
                 return '<a href="' + BASE + "/ImageViewer?url=" + encodeURIComponent(src) + '">' +
-                  '<div class="aspect-[3/2] rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow cursor-pointer">' +
+                  '<div data-anim="zoom" style="--gd:.3s;--gdl:' + (y * 0.05) + 's" class="aspect-[3/2] rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow cursor-pointer">' +
                   '<img src="' + esc(src) + '" alt="' + esc(p + " - " + selected[p] + " " + (y + 1)) + '" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"></div></a>';
               }).join("") + "</div></div></div>";
           }
           return html + "</div>";
         }).join("");
       }
+      function grow() {
+        // The original opens a section by animating its height from 0 and fading it in (0.3s).
+        var panel = list.querySelector(".overflow-hidden > .p-6");
+        panel = panel && panel.parentElement;
+        if (!panel || !panel.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        panel.animate([{ height: "0px", opacity: 0 }, { height: panel.scrollHeight + "px", opacity: 1 }],
+          { duration: 300, easing: "cubic-bezier(.42,0,.58,1)" });
+      }
       list.addEventListener("click", function (e) {
         var b = e.target.closest("button");
         if (!b) return;
-        if (b.dataset.cat) { open = open === b.dataset.cat ? null : b.dataset.cat; render(); }
+        if (b.dataset.cat) { open = open === b.dataset.cat ? null : b.dataset.cat; render(); grow(); }
         else if (b.dataset.sub) { selected[b.dataset.of] = b.dataset.sub; render(); }
       });
       render();
+      grow();
     }).catch(function () { /* keep the server-rendered first category */ });
   }
 
@@ -179,6 +188,7 @@
           contact.reset();
           var ok = document.createElement("p");
           ok.className = "text-green-600 text-center";
+          ok.setAttribute("data-anim", "fade");
           ok.textContent = "Thank you for your message! We'll get back to you soon.";
           contact.appendChild(ok);
           setTimeout(function () { ok.remove(); }, 3000);

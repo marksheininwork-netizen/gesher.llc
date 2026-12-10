@@ -105,6 +105,7 @@ def head(route, media_map):
         '<meta name="mobile-web-app-capable" content="yes">',
         '<meta name="apple-mobile-web-app-status-bar-style" content="black">',
         '<meta name="apple-mobile-web-app-title" content="Gesher LLC">',
+        "<script>document.documentElement.classList.add('anim')</script>",
         f'<link rel="stylesheet" href="{BASE}/assets/site.css">',
         f'<link rel="stylesheet" href="{BASE}/assets/theme.css">',
     ]
