@@ -9,9 +9,10 @@ The live site and its DNS are untouched. Nothing here switches the domain.
 - **Text:** every page's markup was produced by the live site's own code, so wording, tables and
   headings are unchanged. Seven pages were also compared word for word with the live pages
   (Home, About Us, Gallery, Contact Us, Hardwood, FR MDF, Cement Board): all identical.
-- **Images:** 161 unique images. None are self-hosted yet, so the copy still shows them from
-  the old addresses (nothing is broken). Run the **Fetch original images** action once to copy
-  the 138 images Gesher uploaded into `media/`; the next build switches to them automatically.
+- **Images:** 161 unique images. 131 of Gesher's own images are now self-hosted in `media/`
+  (byte-for-byte, SHA-256 in `media/CHECKSUMS.txt`, saved by the "Fetch original images" run on
+  Dec 10). 7 more are missing on the live site itself and keep their old addresses (see
+  `media/MISSING.txt`). The 23 photos from sohotimber.com are not copied.
 - **Documents:** the site links no PDFs or other documents.
 - **Layout:** same compiled stylesheet and markup as the original. Side-by-side screenshots are
   **not verified** yet, because no preview is deployed.
@@ -40,35 +41,35 @@ Result per check: pass, fail, or not verified.
 
 | Path | Title | Main heading | Images on page | Text vs live | Links / routes | Images self-hosted | Layout (side by side) |
 |---|---|---|---|---|---|---|---|
-| / and /Home | Gesher LLC | (video hero, no heading) | 3 | pass (compared with live page) | pass | pending | not verified |
-| /AboutUs | About Us \| Gesher LLC | About Us | 4 | pass (compared with live page) | pass | pending | not verified |
-| /SawnTimber | Sawn Timber \| Gesher LLC | Sawn Timber | 4 | pass (from live site code) | pass | pending | not verified |
-| /Hardwood | Hardwood \| Gesher LLC | Hardwood | 4 | pass (compared with live page) | pass | pending | not verified |
-| /Softwood | Softwood \| Gesher LLC | Softwood (White Wood) | 4 | pass (from live site code) | pass | pending | not verified |
-| /MDF | MDF \| Gesher LLC | MDF | 4 | pass (from live site code) | pass | pending | not verified |
-| /PlainMDF | Plain MDF \| Gesher LLC | Plain MDF | 3 | pass (from live site code) | pass | pending | not verified |
-| /MRMDF | MRMDF \| Gesher LLC | MR MDF | 3 | pass (from live site code) | pass | pending | not verified |
-| /FRMDF | FRMDF \| Gesher LLC | FR MDF (Fire-Retardant) | 3 | pass (compared with live page) | pass | pending | not verified |
-| /MelamineMDF | Melamine MDF \| Gesher LLC | Melamine MDF | 3 | pass (from live site code) | pass | pending | not verified |
-| /JumboMDF | Jumbo MDF \| Gesher LLC | Jumbo MDF | 3 | pass (from live site code) | pass | pending | not verified |
-| /Plywood | Plywood \| Gesher LLC | Plywood | 4 | pass (from live site code) | pass | pending | not verified |
-| /CommercialPly | Commercial Ply \| Gesher LLC | Commercial Plywood | 3 | pass (from live site code) | pass | pending | not verified |
-| /FilmfacedPly | Filmfaced Ply \| Gesher LLC | Filmfaced Plywood | 4 | pass (from live site code) | pass | pending | not verified |
-| /BirchPly | Birch Ply \| Gesher LLC | Birch Plywood | 3 | pass (from live site code) | pass | pending | not verified |
-| /FalcataPly | Falcata Ply \| Gesher LLC | Falcata Plywood | 3 | pass (from live site code) | pass | pending | not verified |
-| /BendyPly | Bendy Ply \| Gesher LLC | Bendy Plywood | 3 | pass (from live site code) | pass | pending | not verified |
-| /Chipboard | Chipboard \| Gesher LLC | Chipboard | 4 | pass (from live site code) | pass | pending | not verified |
-| /SolidChipboard | Solid Chipboard \| Gesher LLC | Solid Chipboard | 4 | pass (from live site code) | pass | pending | not verified |
-| /HollowChipboard | Hollow Chipboard \| Gesher LLC | Hollow Chipboard | 4 | pass (from live site code) | pass | pending | not verified |
-| /Logs | Logs \| Gesher LLC | Logs | 4 | pass (from live site code) | pass | pending | not verified |
-| /HardwoodLogs | Hardwood Logs \| Gesher LLC | Hardwood Logs | 4 | pass (from live site code) | pass | pending | not verified |
-| /SoftwoodLogs | Softwood Logs \| Gesher LLC | Softwood Logs | 4 | pass (from live site code) | pass | pending | not verified |
-| /OSB | OSB \| Gesher LLC | OSB (Oriented Strand Board) | 3 | pass (from live site code) | pass | pending | not verified |
-| /CementBoard | Cement Board \| Gesher LLC | Cement Board | 4 | pass (compared with live page) | pass | pending | not verified |
-| /Flooring | Flooring \| Gesher LLC | Flooring | 4 | pass (from live site code) | pass | pending | not verified |
-| /Gallery | Gallery \| Gesher LLC | Gallery | 161 across 7 sections | pass (compared with live page) | pass | pending | not verified |
-| /ImageViewer | Image Viewer \| Gesher LLC | Image Not Found | 3 | pass (from live site code) | pass | pending | not verified |
-| /ContactUs | Contact Us \| Gesher LLC | Reach Us | 3 | pass (compared with live page) | pass | pending | not verified |
+| / and /Home | Gesher LLC | (video hero, no heading) | 3 | pass (compared with live page) | pass | pass | not verified |
+| /AboutUs | About Us \| Gesher LLC | About Us | 4 | pass (compared with live page) | pass | pass | not verified |
+| /SawnTimber | Sawn Timber \| Gesher LLC | Sawn Timber | 4 | pass (from live site code) | pass | pass, except 1 photo from sohotimber.com (left as on live site) | not verified |
+| /Hardwood | Hardwood \| Gesher LLC | Hardwood | 4 | pass (compared with live page) | pass | pass | not verified |
+| /Softwood | Softwood \| Gesher LLC | Softwood (White Wood) | 4 | pass (from live site code) | pass | pass | not verified |
+| /MDF | MDF \| Gesher LLC | MDF | 4 | pass (from live site code) | pass | pass, except 1 photo from sohotimber.com (left as on live site) | not verified |
+| /PlainMDF | Plain MDF \| Gesher LLC | Plain MDF | 3 | pass (from live site code) | pass | pass | not verified |
+| /MRMDF | MRMDF \| Gesher LLC | MR MDF | 3 | pass (from live site code) | pass | pass | not verified |
+| /FRMDF | FRMDF \| Gesher LLC | FR MDF (Fire-Retardant) | 3 | pass (compared with live page) | pass | pass | not verified |
+| /MelamineMDF | Melamine MDF \| Gesher LLC | Melamine MDF | 3 | pass (from live site code) | pass | pass | not verified |
+| /JumboMDF | Jumbo MDF \| Gesher LLC | Jumbo MDF | 3 | pass (from live site code) | pass | pass | not verified |
+| /Plywood | Plywood \| Gesher LLC | Plywood | 4 | pass (from live site code) | pass | pass | not verified |
+| /CommercialPly | Commercial Ply \| Gesher LLC | Commercial Plywood | 3 | pass (from live site code) | pass | pass | not verified |
+| /FilmfacedPly | Filmfaced Ply \| Gesher LLC | Filmfaced Plywood | 4 | pass (from live site code) | pass | pass | not verified |
+| /BirchPly | Birch Ply \| Gesher LLC | Birch Plywood | 3 | pass (from live site code) | pass | pass | not verified |
+| /FalcataPly | Falcata Ply \| Gesher LLC | Falcata Plywood | 3 | pass (from live site code) | pass | pass | not verified |
+| /BendyPly | Bendy Ply \| Gesher LLC | Bendy Plywood | 3 | pass (from live site code) | pass | pass | not verified |
+| /Chipboard | Chipboard \| Gesher LLC | Chipboard | 4 | pass (from live site code) | pass | pass | not verified |
+| /SolidChipboard | Solid Chipboard \| Gesher LLC | Solid Chipboard | 4 | pass (from live site code) | pass | pass | not verified |
+| /HollowChipboard | Hollow Chipboard \| Gesher LLC | Hollow Chipboard | 4 | pass (from live site code) | pass | pass | not verified |
+| /Logs | Logs \| Gesher LLC | Logs | 4 | pass (from live site code) | pass | pass | not verified |
+| /HardwoodLogs | Hardwood Logs \| Gesher LLC | Hardwood Logs | 4 | pass (from live site code) | pass | pass | not verified |
+| /SoftwoodLogs | Softwood Logs \| Gesher LLC | Softwood Logs | 4 | pass (from live site code) | pass | pass | not verified |
+| /OSB | OSB \| Gesher LLC | OSB (Oriented Strand Board) | 3 | pass (from live site code) | pass | pass | not verified |
+| /CementBoard | Cement Board \| Gesher LLC | Cement Board | 4 | pass (compared with live page) | pass | pass | not verified |
+| /Flooring | Flooring \| Gesher LLC | Flooring | 4 | pass (from live site code) | pass | pass | not verified |
+| /Gallery | Gallery \| Gesher LLC | Gallery | 161 across 7 sections | pass (compared with live page) | pass | 131 self-hosted; 23 from sohotimber.com and 7 missing on live site left at old addresses | not verified |
+| /ImageViewer | Image Viewer \| Gesher LLC | Image Not Found | 3 | pass (from live site code) | pass | pass | not verified |
+| /ContactUs | Contact Us \| Gesher LLC | Reach Us | 3 | pass (compared with live page) | pass | pass | not verified |
 
 `/ImageViewer` takes `?url=` like the original. Old links that point at the old image addresses
 still open. Without a valid address it shows the original "Image Not Found" view, which is also
@@ -93,11 +94,7 @@ used as the 404 page.
 
 ## Open issues
 
-1. **Images not self-hosted yet.** This session's network could not reach the old image hosts.
-   Run Actions > "Fetch original images" > Run workflow. It commits the 131 Gesher images that
-   still exist on the old host. The first run (Dec 9) saved nothing because 7 images failed; the
-   script now records those in `media/MISSING.txt` and commits the rest.
-   **7 images are missing on the live site itself** (the old host answers 404). All 7 are in
+1. **7 images are missing on the live site itself** (the old host answers 404). All 7 are in
    Gallery > MDF > "MR MDF", so that sub-category already shows broken pictures today. The copy
    keeps their original addresses, exactly like the live site:
    `53e92d5c6_MR-MDF-1.jpg`, `8b3e41a7d_MR-MDF-1-169x300.jpg`, `ccde9c71a_MR-MDF-2.jpg`,
