@@ -94,7 +94,16 @@ used as the 404 page.
 ## Open issues
 
 1. **Images not self-hosted yet.** This session's network could not reach the old image hosts.
-   Run Actions > "Fetch original images" > Run workflow. It commits the 138 images Gesher uploaded.
+   Run Actions > "Fetch original images" > Run workflow. It commits the 131 Gesher images that
+   still exist on the old host. The first run (Dec 9) saved nothing because 7 images failed; the
+   script now records those in `media/MISSING.txt` and commits the rest.
+   **7 images are missing on the live site itself** (the old host answers 404). All 7 are in
+   Gallery > MDF > "MR MDF", so that sub-category already shows broken pictures today. The copy
+   keeps their original addresses, exactly like the live site:
+   `53e92d5c6_MR-MDF-1.jpg`, `8b3e41a7d_MR-MDF-1-169x300.jpg`, `ccde9c71a_MR-MDF-2.jpg`,
+   `02c6a5f84_MR-MDF-2-300x300.jpg`, `8989e1854_MR-MDF-3.jpg`, `bc31c4ebd_MR-MDF-3-300x225.jpg`,
+   `68f6da068_MR-MDF-4.jpg`. If Gesher still has the original files, add them to `media/` with
+   these names and the next build uses them.
 2. **Forms.** On the live site the Contact form sends nothing: it waits one second and shows
    "Thank you for your message!". The newsletter box emails a welcome note through Base44's mail
    service. In this copy both open the visitor's email app addressed to info@gesher-llc.com, then show

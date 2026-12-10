@@ -11,6 +11,7 @@ import hashlib
 import json
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -30,7 +31,7 @@ def get(url):
 
 
 def main():
-    ok, failed, skipped = [], [], []
+    ok, failed, missing, skipped = [], [], [], []
     for item in ASSETS:
         if not item["owned"] and not INCLUDE_THIRD_PARTY:
             skipped.append(item["local"])
@@ -39,14 +40,21 @@ def main():
         if dest.exists() and dest.stat().st_size > 0:
             ok.append((item["local"], dest.read_bytes()))
             continue
-        data, err = None, None
+        data, err, gone = None, None, True
         for src in item["sources"]:
             for attempt in range(3):
                 try:
                     data = get(src)
                     break
+                except urllib.error.HTTPError as e:
+                    err = f"{src}: HTTP {e.code}"
+                    if e.code in (404, 410):
+                        break  # the file no longer exists on the old host
+                    gone = False
+                    time.sleep(2 * (attempt + 1))
                 except Exception as e:  # noqa: BLE001
                     err = f"{src}: {e}"
+                    gone = False
                     time.sleep(2 * (attempt + 1))
             if data:
                 break
@@ -54,15 +62,25 @@ def main():
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(data)
             ok.append((item["local"], data))
+        elif gone:
+            missing.append(f"{item['local']}  ({err})")
         else:
             failed.append(f"{item['local']}  ({err})")
     lines = [f"{hashlib.sha256(d).hexdigest()}  {len(d):>9}  {p}" for p, d in sorted(ok)]
     (ROOT / "media").mkdir(exist_ok=True)
     (ROOT / "media" / "CHECKSUMS.txt").write_text("\n".join(lines) + "\n")
-    print(f"downloaded or present: {len(ok)}, failed: {len(failed)}, skipped third-party: {len(skipped)}")
+    # Images the old host itself no longer has (404/410). The pages keep their original
+    # address for these, exactly as the live site does, and they are listed here.
+    (ROOT / "media" / "MISSING.txt").write_text(
+        "".join(m + "\n" for m in missing) or "none\n")
+    print(f"downloaded or present: {len(ok)}, missing on old site: {len(missing)}, "
+          f"failed: {len(failed)}, skipped third-party: {len(skipped)}")
+    for m in missing:
+        print("MISSING ON OLD SITE", m)
     for f in failed:
         print("FAILED", f)
-    sys.exit(1 if failed else 0)
+    # Fail only on errors that may be temporary, so what did download is still committed.
+    sys.exit(1 if failed or not ok else 0)
 
 
 if __name__ == "__main__":
