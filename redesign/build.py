@@ -23,14 +23,14 @@ PRODUCTS = [  # (name, route, [(sub name, route)], photo) — the original Produ
     ("Chipboard", "/Chipboard", [("Solid", "/SolidChipboard"), ("Hollow", "/HollowChipboard")], "chip"),
     ("Logs", "/Logs", [("Hardwood", "/HardwoodLogs"), ("Softwood", "/SoftwoodLogs")], "logs"),
     ("OSB", "/OSB", [], "osb"),
-    ("Cement Board", "/CementBoard", [], "cement"),
+    ("Cement Board", "/CementBoard", [], "board"),
     ("Flooring", "/Flooring", [], "flooring"),
 ]
-PHOTO = {"SawnTimber": "planks", "Hardwood": "hardwood", "Softwood": "softwood", "MDF": "board", "PlainMDF": "workshop",
-         "MRMDF": "saw", "FRMDF": "chisel", "MelamineMDF": "workshop", "JumboMDF": "board", "Plywood": "ply",
-         "CommercialPly": "ply2", "FilmfacedPly": "cement", "BirchPly": "planks", "FalcataPly": "softwood", "BendyPly": "chisel",
-         "Chipboard": "chip", "SolidChipboard": "chip", "HollowChipboard": "saw", "Logs": "logs", "HardwoodLogs": "logs2",
-         "SoftwoodLogs": "forest", "OSB": "osb", "CementBoard": "cement", "Flooring": "flooring"}
+PHOTO = {"SawnTimber": "planks", "Hardwood": "hardwood", "Softwood": "softwood", "MDF": "board", "PlainMDF": "board",
+         "MRMDF": "board", "FRMDF": "board", "MelamineMDF": "board", "JumboMDF": "board", "Plywood": "ply",  # TODO ai MDF types
+         "CommercialPly": "ply2", "FilmfacedPly": "filmply", "BirchPly": "plystack", "FalcataPly": "plyface", "BendyPly": "plystack",
+         "Chipboard": "chip", "SolidChipboard": "chip", "HollowChipboard": "chip", "Logs": "logs", "HardwoodLogs": "logs2",
+         "SoftwoodLogs": "forest", "OSB": "osb", "CementBoard": "board", "Flooring": "flooring"}  # TODO ai cement board, bendy ply
 TITLE = {"MRMDF": "MRMDF", "FRMDF": "FRMDF", "MelamineMDF": "Melamine MDF", "JumboMDF": "Jumbo MDF", "PlainMDF": "Plain MDF",
          "CommercialPly": "Commercial Ply", "FilmfacedPly": "Filmfaced Ply", "BirchPly": "Birch Ply", "FalcataPly": "Falcata Ply",
          "BendyPly": "Bendy Ply", "SolidChipboard": "Solid Chipboard", "HollowChipboard": "Hollow Chipboard", "HardwoodLogs": "Hardwood Logs",
