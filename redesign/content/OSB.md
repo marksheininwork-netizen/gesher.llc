@@ -1,0 +1,4 @@
+# OSB (Oriented Strand Board)
+Oriented Strand Board (OSB) is an engineered wood panel made from compressed layers of wood strands bonded with adhesive. It offers excellent strength, durability, and cost-effectiveness for various construction applications.
+OSB is widely used in residential and commercial construction for sheathing, subflooring, and roof decking. Its structural integrity and moisture resistance make it a reliable choice for builders and contractors.
+Gesher L.L.C-FZ provides high-quality OSB products that meet international standards, ensuring optimal performance for your construction projects.

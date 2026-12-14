@@ -1,0 +1,3 @@
+# FR MDF (Fire-Retardant)
+FR MDF (Fire-Retardant Medium-Density Fiberboard) is an engineered wood product specifically designed to enhance fire safety in residential and commercial spaces. Crafted from fine wood fibers bonded with specialized fire-retardant resins, it offers superior flame resistance while maintaining the smooth, consistent surface and workability that MDF is known for.
+Perfect for applications requiring enhanced fire safety standards, such as commercial buildings, hotels, hospitals, and public spaces. Gesher L.L.C-FZ offers premium FR MDF from trusted brands, ensuring compliance with safety regulations while delivering exceptional quality and performance. Choose from a wide range of sizes suitable for your building & construction needs.

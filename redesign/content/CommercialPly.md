@@ -1,0 +1,5 @@
+# Commercial Plywood
+Commercial Plywood, a versatile engineered wood product, offering a balanced combination of strength, stability, and affordability. Its smooth, consistent surface makes it ideal for a wide range of applications, including furniture manufacturing, interior paneling, shelving, and general-purpose construction projects. Renowned for its ease of workability and ability to accept paints, laminates, or veneers, Commercial Plywood is a staple for creating durable, aesthetically pleasing interiors.
+Gesher L.L.C-FZ, a leading supplier in the UAE, offers premium Commercial Plywood sourced from trusted global suppliers, available in various sizes and grades to meet diverse project needs. With the ability to supply any quantity at competitive pricing, Gesher L.L.C-FZ ensures high-quality solutions for builders, designers, and contractors seeking reliable, budget-friendly materials for their projects.
+| ORIGIN| BRAND| SIZE| THICKNESS
+| Thailand| Advance Fibre| W = 6ft x L = 12ft| 12 | 18 MM

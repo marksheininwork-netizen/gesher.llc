@@ -1,0 +1,8 @@
+# Sawn Timber
+[img: Sawn Timber | content/uploads/2025/07/Add-a-little-bit-of-body-text-15.jpg]
+Sawn timber, encompassing both hardwood and softwood (White Wood), is a cornerstone of premium woodworking, offering a diverse range of strengths, aesthetics, and applications for discerning craftsmen and builders. Hardwood, derived from deciduous trees, is celebrated for its robust durability, rich grain patterns, and vibrant colors, making it ideal for luxurious furniture, intricate cabinetry, and sophisticated interior finishes. Softwood, or White Wood, sourced from coniferous trees, is prized for its light, elegant hue, smooth texture, and affordability, excelling in construction, formwork, and refined interior trim.
+Gesher L.L.C-FZ stands as one of the largest stockists, wholesalers, and retailers of sawn timber in the UAE, offering an extensive selection of species, sizes, and grades sourced from premier regions, including America, Europe, Africa, and the Far East for hardwoods, and Germany, Romania, Chile, and Canada for White Wood. Committed to delivering the finest quality timber, Gesher L.L.C-FZ caters to every construction, cabinetry, and interior decoration need, ensuring exceptional craftsmanship and enduring value at competitive prices for projects of all scales.
+### Hardwood
+Premium hardwood from America, Europe, Africa, and the Far East
+### Softwood (White Wood)
+Quality softwood from Germany, Romania, Chile, and Canada

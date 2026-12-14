@@ -1,0 +1,5 @@
+# Hardwood Logs
+[img: Hardwood Logs | ublic/697d1959ec09b851f1e90dd2/ef2ab9f5d_cut-from-logs-1.jpg]
+Are you seeking robust, enduring, and exotic lumber to elevate your distinguished villa project or prestigious construction endeavor? We invite you to explore our finest collection of premium hardwood logs, where uncompromising quality meets exceptional variety.
+Our extensive range includes the remarkably dense and resilient Red and Yellow Balau, ideal for projects demanding superior strength and longevity; the versatile mid-range Bilinga and Iroko, renowned for their balanced durability and aesthetic appeal; and the cost-effective yet reliable Dabema, offering steadfast performance for diverse applications.
+We warmly welcome you to visit our expansive yard and saw-mill, where you can immerse yourself in the grandeur of our substantial lumber logs and hand-select the perfect species to bring your vision to life with unmatched elegance and durability.
