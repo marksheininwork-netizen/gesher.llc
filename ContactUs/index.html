@@ -35,13 +35,13 @@
     <p>Email: <a href="mailto:info@gesher-llc.com">info@gesher-llc.com</a><br>Phone: <a href="tel:+971551911764">+971551911764</a></p>
     <p style="margin-top:1.2rem"><b>First Abu Dhabi Bank PJSC (FAB)</b><br><span class="mono">SWIFT: NBADAEAA</span></p></div>
     <div class="map"><iframe title="Map: The Meydan Hotel, Nad Al Sheba, Dubai" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=The%20Meydan%20Hotel,%20Nad%20Al%20Sheba,%20Dubai&amp;z=15&amp;output=embed"></iframe></div></div>
-  <div class="form-card"><div class="form-body"><h3 style="font-size:1.6rem">Send us a message</h3><form id="contact-form" novalidate>
+  <div class="form-card"><div class="form-body"><h3 style="font-size:1.6rem">Send us a message</h3><form id="contact-form" novalidate aria-label="Contact Gesher" data-contact-site="gesher.llc" data-contact-action="gesher_contact" data-contact-endpoint="" data-contact-sitekey="">
     <input type="hidden" name="subject" value="Website enquiry">
     <div class="field"><label for="c-name">Name <i>*</i></label><input id="c-name" name="name" required autocomplete="name"></div>
     <div class="field"><label for="c-email">Email <i>*</i></label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
     <div class="field"><label for="c-msg">Message <i>*</i></label><textarea id="c-msg" name="message" required></textarea></div>
     <button class="btn" type="submit">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
-    <p class="form-note">Sending opens your email program with your message addressed to info@gesher-llc.com.</p></form></div>
+    <p class="form-note">Sending opens your email program with your message addressed to info@gesher-llc.com.</p><p class="form-note" data-contact-state role="status"></p><p class="form-note" data-contact-fallback hidden>Please use the contact details listed on this page.</p></form></div>
     <div class="form-done" role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><h3>Thank you</h3><p>Thank you for your message! We'll get back to you soon.</p></div></div>
 </div></section>
 </main>
@@ -63,5 +63,6 @@
   <div class="opt"><span>Stop animations</span><button class="toggle" data-opt="motion">On/Off</button></div>
   <button class="reset" type="button">Reset all settings</button></div>
 <script src="/gesher.llc/js/site.js" defer></script>
+<script type="module" src="/gesher.llc/js/contact-start.mjs"></script>
 </body>
 </html>
