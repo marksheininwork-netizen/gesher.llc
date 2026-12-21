@@ -1,6 +1,7 @@
 :root{--ink:#14261a;--ink-2:#1b3323;--ink-3:#24432e;--paper:#f6f3ee;--paper-2:#ece6dc;--line:#ddd4c6;
 --accent:#a3262a;--accent-ink:#8a1f22;--accent-soft:#f6e3e1;--accent-light:#e6a07a;--glow:rgba(196,145,92,.32)}
-.site-header .brand img.logo.wide{height:3.5rem;background:#fff;border-radius:8px;padding:.2rem .4rem}
+.site-header{background:#fff}
+.site-header .brand img.logo.wide{width:auto;height:3.5rem;object-fit:contain;background:transparent;border-radius:0;padding:0}
 .site-footer .brand img.logo.wide{background:#fff;padding:.5rem .8rem;border-radius:12px;height:4.4rem}
 .spec{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);margin:2rem 0}
 .spec table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:34rem}
