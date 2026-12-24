@@ -28,3 +28,16 @@
 .newsletter button svg{width:1.1rem;height:1.1rem}.newsletter button{border:0;color:#fff;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;padding:0 1rem;cursor:pointer}
 .newsletter .ok{color:#9be3a8;font-size:.9rem;margin:.5rem 0 0}
 @media(max-width:860px){.own-strip{grid-template-columns:repeat(2,1fr)}.own-strip img:nth-child(5){display:none}}
+/* Compact, uncropped footer identity at narrow and wide widths. */
+.site-footer .foot-top > div { min-width: 0; }
+.site-footer .brand { min-width: 0; max-width: 100%; flex-wrap: wrap; }
+.site-footer .brand > span { min-width: 0; overflow-wrap: anywhere; }
+.site-footer .brand img.logo,
+.site-footer .brand img.logo.wide,
+.site-footer .brand img.brand-mark {
+  display: block; width: auto; height: auto; max-width: min(100%, 9rem);
+  max-height: 2.5rem; object-fit: contain; object-position: center;
+  flex: 0 1 auto; box-sizing: border-box;
+}
+.site-footer .brand img.logo.wide { padding: .25rem .4rem; }
+.site-footer .brand img.brand-mark { max-height: 2rem; max-width: 2rem; }
